@@ -4,7 +4,7 @@
 
 ## 怎样下载 CoLand，如何选择版本？
 
-请使用[官网下载区](https://www.coland.ai/zh#download)，这里提供当前稳定版及已开放的安装包：
+请使用[官网下载区](https://www.coland.ai/zh/download)，这里提供当前稳定版及已开放的安装包：
 
 - **macOS 13 或更高版本**：M 系列芯片选择 Apple Silicon / ARM64，Intel 芯片选择 Intel / x64。可以在“关于本机”中查看芯片类型。
 - **Linux x64**：Debian / Ubuntu 可以选择 DEB；兼容的 Linux 发行版也可选择 AppImage，需要 FUSE 2。

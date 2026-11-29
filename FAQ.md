@@ -4,7 +4,7 @@ English · [简体中文](FAQ.zh-CN.md) · [Back to CoLand](README.md)
 
 ## How do I download CoLand and choose the right version?
 
-Use the [official download page](https://www.coland.ai/#download). It lists the current stable release and available packages:
+Use the [official download page](https://www.coland.ai/download). It lists the current stable release and available packages:
 
 - **macOS 13 or later:** choose Apple Silicon / ARM64 for an M-series Mac, or Intel / x64 for an Intel Mac. You can check your chip in **About This Mac**.
 - **Linux x64:** choose the DEB package for Debian / Ubuntu, or AppImage for a compatible Linux distribution with FUSE 2.
