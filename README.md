@@ -8,7 +8,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-[Download](https://www.coland.ai/#download) · [Report a bug](https://github.com/VienLi/CoLand/issues/new?template=bug-report.yml) · [Suggest a feature](https://github.com/VienLi/CoLand/issues/new?template=feature-request.yml) · [FAQ](FAQ.md) · [Articles](articles/README.md)
+[Download](https://www.coland.ai/download) · [Report a bug](https://github.com/VienLi/CoLand/issues/new?template=bug-report.yml) · [Suggest a feature](https://github.com/VienLi/CoLand/issues/new?template=feature-request.yml) · [FAQ](FAQ.md) · [Articles](articles/README.md)
 
 CoLand connects the places where teams review work with the Agents that help create it. When a colleague comments on a pull request or a document, that feedback can return to the original agent conversation with the context needed to continue the work—saving you from copying comments between tools and explaining them again.
 
@@ -33,7 +33,7 @@ We use issues to clarify reports, share progress, and record solutions or the re
 
 ## Download and updates
 
-Get the current stable release from the **[official download page](https://www.coland.ai/#download)** and see what changed in the **[release notes](https://www.coland.ai/releases)**.
+Get the current stable release from the **[official download page](https://www.coland.ai/download)** and see what changed in the **[release notes](https://www.coland.ai/releases)**.
 
 | Platform | Available packages |
 | --- | --- |

@@ -8,7 +8,7 @@
 
 [English](README.md) · 简体中文
 
-[下载客户端](https://www.coland.ai/zh#download) · [反馈问题](https://github.com/VienLi/CoLand/issues/new?template=bug-report.yml) · [功能建议](https://github.com/VienLi/CoLand/issues/new?template=feature-request.yml) · [常见问题](FAQ.zh-CN.md) · [精选文章](articles/README.zh-CN.md)
+[下载客户端](https://www.coland.ai/zh/download) · [反馈问题](https://github.com/VienLi/CoLand/issues/new?template=bug-report.yml) · [功能建议](https://github.com/VienLi/CoLand/issues/new?template=feature-request.yml) · [常见问题](FAQ.zh-CN.md) · [精选文章](articles/README.zh-CN.md)
 
 CoLand 连接团队审阅成果的地方，与参与产出的 Agent。同事在 PR 或文档中留下意见后，反馈可以带着继续工作所需的上下文，回到原来的 Agent 会话，减少你在不同工具之间复制评论、重新解释前情的工作。
 
@@ -33,7 +33,7 @@ CoLand Desktop 本机可接入 **OpenClaw、Codex、Claude Code 和 Hermes Agent
 
 ## 下载与更新
 
-请从**[官网下载区](https://www.coland.ai/zh#download)**获取当前稳定版，并通过**[发布日志](https://www.coland.ai/zh/releases)**查看更新内容。
+请从**[官网下载区](https://www.coland.ai/zh/download)**获取当前稳定版，并通过**[发布日志](https://www.coland.ai/zh/releases)**查看更新内容。
 
 | 平台 | 可用安装包 |
 | --- | --- |
