@@ -43,14 +43,14 @@ Get the current stable release from the **[official download page](https://www.c
 
 The website is the source for current versions and download availability. Installation packages are distributed there.
 
-## Featured articles
+## Guides and articles
 
-These four articles are also available in Chinese. Read the [article index](articles/README.md) for both editions and their original publication details.
+- [CoLand Desktop Quick Start](https://www.coland.ai/getting-started) — install Desktop and connect your first agent and collaboration tool.
+- [OpenClaw and GitHub walkthrough](https://www.coland.ai/articles/openclaw-github-quick-start) — review two pull requests and see each comment return to its original chat.
+- [Pricing and membership plans](https://www.coland.ai/pricing) — compare plans and collaboration limits.
+- [Website directory](WEBSITE.md) — find all guides, articles, release notes, and policies.
 
-- [About CoLand](articles/en/about-coland.md) — one founder, a team of Agents, and the everyday work that led to CoLand.
-- [Product Notes—Judgments About the Future](articles/en/architecture-evolution-prologue.md) — the assumptions guiding CoLand's long-term direction.
-- [Product Notes—Giving People Their Attention Back](articles/en/architecture-evolution-feedback.md) — reduce manual feedback forwarding and organize scattered tools, devices, and Agents.
-- [Product Notes—Decisions Are the Most Important Asset](articles/en/architecture-evolution-decisions.md) — our next-stage thinking on decision Agents and experience that stays under your control.
+Selected editions are also available in the [GitHub article index](articles/README.md).
 
 ## Team and community
 

@@ -43,14 +43,14 @@ CoLand Desktop 本机可接入 **OpenClaw、Codex、Claude Code 和 Hermes Agent
 
 最新版本与下载开放情况以官网为准，安装包统一通过官网分发。
 
-## 精选文章
+## 实操指南与文章
 
-以下四篇文章均提供完整英文译文。[文章索引](articles/README.zh-CN.md)汇总了双语版本和原始发布信息。
+- [CoLand Desktop 快速开始](https://www.coland.ai/zh/getting-started) — 安装 Desktop，连接第一个 Agent 和协作工具。
+- [OpenClaw 与 GitHub PR 实操指南](https://www.coland.ai/zh/articles/openclaw-github-quick-start) — 评审两个 PR，观察意见怎样回到各自的原会话。
+- [价格与会员方案](https://www.coland.ai/zh/pricing) — 比较方案和协作事件额度。
+- [官网目录](WEBSITE.zh-CN.md) — 查阅全部指南、文章、发布日志和政策。
 
-- [关于 CoLand](articles/zh-CN/about-coland.md)：一位创始人与一群 Agent，以及催生 CoLand 的日常工作。
-- [产品手记-对未来的一些判断](articles/zh-CN/architecture-evolution-prologue.md)：指导 CoLand 长期方向的一组假设。
-- [产品手记-把注意力还给人](articles/zh-CN/architecture-evolution-feedback.md)：减少反馈搬运，组织分散的平台、设备和 Agent。
-- [产品手记-决策是最重要的资产](articles/zh-CN/architecture-evolution-decisions.md)：关于决策 Agent 和由用户掌握经验的下一阶段思考。
+[GitHub 文章索引](articles/README.zh-CN.md)也保留了部分文章的中英文版本。
 
 ## 团队与社区
 
