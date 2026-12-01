@@ -1,6 +1,13 @@
-# Featured articles
+# Articles
 
 English · [简体中文](README.zh-CN.md) · [Back to CoLand](../README.md)
+
+## Read on the website
+
+- [All website articles with summaries](../WEBSITE.md#articles) — find practical guides and product notes.
+- [Latest articles on CoLand](https://www.coland.ai/articles) — browse articles by publication date.
+
+## Selected GitHub editions
 
 These are the four articles featured on the website on November 14, 2026, with full English and Chinese editions. Start with About CoLand, then read the three Product Notes in order: our judgments about the future, the work we are doing today, and the next stage we are exploring.
 
