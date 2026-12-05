@@ -47,6 +47,7 @@ The website is the source for current versions and download availability. Instal
 
 - [CoLand Desktop Quick Start](https://www.coland.ai/getting-started) — install Desktop and connect your first agent and collaboration tool.
 - [OpenClaw and GitHub walkthrough](https://www.coland.ai/articles/openclaw-github-quick-start) — review two pull requests and see each comment return to its original chat.
+- [How teams collaborate on code, websites, and media](https://www.coland.ai/articles/coland-collaboration-workflow) — follow three video walkthroughs of team review and revision.
 - [Pricing and membership plans](https://www.coland.ai/pricing) — compare plans and collaboration limits.
 - [Website directory](WEBSITE.md) — find all guides, articles, release notes, and policies.
 
