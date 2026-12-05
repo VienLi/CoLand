@@ -15,6 +15,7 @@ Find CoLand downloads, setup guides, articles, release notes, and policies on th
 
 - [All articles on the website](https://www.coland.ai/articles) — Browse guides, product updates, and notes from the CoLand team by date.
 - [CoLand Quick Start: Your First Workflow with OpenClaw and GitHub](https://www.coland.ai/articles/openclaw-github-quick-start) — Set up OpenClaw and GitHub, then follow two PR reviews back to their original chats.
+- [How teams collaborate on code, websites, and media](https://www.coland.ai/articles/coland-collaboration-workflow) — follow three video walkthroughs of team review and revision.
 - [Use CoLand to Speed Up Code Reviews](https://www.coland.ai/articles/beyond-the-first-draft) — Keep reviewers in the pull request while the agent receives the feedback it needs to revise the code.
 - [Bring cross-team feedback back into your campaign plan](https://www.coland.ai/articles/feedback-needs-context) — Follow how comments from several departments can reach the agent revising a campaign plan.
 - [CoLand Launches: Connect Your Agents, Free Up Your Attention](https://www.coland.ai/articles/coland-launches) — Watch the English launch video for a walkthrough of the review workflow.

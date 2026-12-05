@@ -15,6 +15,7 @@
 
 - [官网文章列表](https://www.coland.ai/zh/articles) — 按发布时间浏览实操指南、产品进展和团队手记。
 - [CoLand 快速开始：用 OpenClaw 和 GitHub 跑通第一个工作流](https://www.coland.ai/zh/articles/openclaw-github-quick-start) — 接入 OpenClaw 和 GitHub，用两个 PR 验证评审意见回到各自原会话。
+- [用 CoLand 串起开发、网页走查和音视频创作](https://www.coland.ai/zh/articles/coland-collaboration-workflow) — 通过三个视频，看团队怎样提出反馈并跟进修改。
 - [用 CoLand 加速 Code Review](https://www.coland.ai/zh/articles/beyond-the-first-draft) — 评审者继续在 PR 留言，Agent 在原会话里收到意见并继续修改。
 - [一份活动方案怎样跟进多个部门的修改意见？](https://www.coland.ai/zh/articles/feedback-needs-context) — 看多个部门的方案批注怎样接上 Agent 的修改过程。
 - [CoLand 正式发布：连接你的 Agent，释放你的注意力](https://www.coland.ai/zh/articles/coland-launches) — 观看英文发布视频，了解 GitHub PR 和飞书云文档的评审反馈流程。

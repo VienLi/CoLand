@@ -47,6 +47,7 @@ CoLand Desktop 本机可接入 **OpenClaw、Codex、Claude Code 和 Hermes Agent
 
 - [CoLand Desktop 快速开始](https://www.coland.ai/zh/getting-started) — 安装 Desktop，连接第一个 Agent 和协作工具。
 - [OpenClaw 与 GitHub PR 实操指南](https://www.coland.ai/zh/articles/openclaw-github-quick-start) — 评审两个 PR，观察意见怎样回到各自的原会话。
+- [用 CoLand 串起开发、网页走查和音视频创作](https://www.coland.ai/zh/articles/coland-collaboration-workflow) — 通过三个视频，看团队怎样提出反馈并跟进修改。
 - [价格与会员方案](https://www.coland.ai/zh/pricing) — 比较方案和协作事件额度。
 - [官网目录](WEBSITE.zh-CN.md) — 查阅全部指南、文章、发布日志和政策。
 
